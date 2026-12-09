@@ -24,6 +24,7 @@ This repository holds client configurations, a Claude plugin, a Codex plugin mar
 | **Windsurf / Devin Desktop** | MCP settings, [example](examples/windsurf-mcp_config.json) |
 | **Cline** | `cline_mcp_settings.json`, [example](examples/cline_mcp_settings.json); an agent can follow [llms-install.md](llms-install.md) |
 | **LM Studio** | [Add to LM Studio](lmstudio://add_mcp?name=gold-standard-analytics&config=eyJ1cmwiOiJodHRwczovL3d3dy5nb2xkc3RhbmRhcmRhbmFseXRpY3MuY29tL2FwaS9tY3AifQ%3D%3D) |
+| **Kiro** | [Add to Kiro](https://kiro.dev/launch/mcp/add?name=gold-standard-analytics&config=%7B%22url%22%3A%22https%3A%2F%2Fwww.goldstandardanalytics.com%2Fapi%2Fmcp%22%7D) |
 | **Docker MCP Toolkit** | After the catalog listing: `docker mcp server enable gold-standard-analytics` |
 | **stdio-only clients** | The published `mcp-remote` bridge: [example](examples/stdio-bridge.json) |
 | **`gsa` command line** | One file, no dependencies, Node 20 or later (below) |
