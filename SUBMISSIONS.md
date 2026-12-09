@@ -20,7 +20,7 @@ Done through the owner's Chrome (signed in with GitHub as `goldstandardanalytics
 | 3b | Grok marketplace official form | **Pending owner** | Filled, not submitted: it has a required attestation "I've tested it locally and in the app" and says submitting agrees to the Publisher Terms. Test the install in Cursor (deeplink in the README), tick the box and click Submit in the open tab "Submit a plugin \| Grok" |
 | 4 | Antigravity interest form | **Pending owner** | Filled through page 3; the last page needs "Yes" to commit the company to Google's plugin guidelines. Click Yes and Submit in the open "Antigravity Plugin Interest Form" tab (form answers use team@goldstandardanalytics.com, not a personal Google account) |
 | 5 | mcpservers.org | **Submitted** (free plan) | Review within 2 weeks; approval email goes to team@ |
-| 6 | mcp.tc | **Submitted** | Status page https://mcp.tc/s/yrhyraZ7KCf7gu7m (queued; usually minutes) |
+| 6 | mcp.tc | **Listed** | Status page https://mcp.tc/s/yrhyraZ7KCf7gu7m shows Queued, Checking, Reviewing and Listed all done (checked later on 9 Dec) |
 | 7 | API Tracker | **Pending owner** | Filled as an MCP server listing and requested the email verification link, sent to team@goldstandardanalytics.com: click it to send the submission. The API listing (type API) is not filed yet |
 | 8 | APIs.guru | **Submitted** | Issue https://github.com/APIs-guru/openapi-directory/issues/5090 |
 | 9 | Kiro registry | **Pending owner** | Form filled, not submitted (submit means agreeing to the Kiro Registry Publisher Terms). The README now carries the "Add to Kiro" link, privacy and support links the form requires. Review the open "Share what you've built \- Kiro" tab (logo already uploaded) and click Submit |
@@ -28,7 +28,7 @@ Done through the owner's Chrome (signed in with GitHub as `goldstandardanalytics
 | 11 | LobeHub | **Pending owner** | Publishing is a CLI flow that needs a LobeHub sign-in and GitHub connect (Node 22+): `npx -y @lobehub/market-cli login`, `npx -y @lobehub/market-cli github connect`, `npx -y @lobehub/market-cli plugin submit https://github.com/goldstandardanalytics/Lab-Testing-MCP-Lab-Ordering-for-Agents`, then `npx -y @lobehub/market-cli plugin list --output json` |
 | 12 | mcp.so | Skipped | The only option on the form is the $39 paid submission |
 | 13 | Docker MCP Catalog | **PR open** | https://github.com/docker/mcp-registry/pull/8521 (CI needs a Docker maintainer to approve the first run) |
-| 14 | Kilo marketplace | **PR open** | https://github.com/Kilo-Org/kilo-marketplace/pull/1046 |
+| 14 | Kilo marketplace | **PR open** | https://github.com/Kilo-Org/kilo-marketplace/pull/1046 (follow-up commit switched the repo URL to the renamed repository; the other three PR bodies were edited the same way) |
 | 15 | Obot catalog | **PR open** | https://github.com/obot-platform/mcp-catalog/pull/1771 |
 | 16 | Raycast | **PR open** | https://github.com/raycast/extensions/pull/34722 |
 | 17 | Cline | **Pending owner** | The issue template has two required attestations (Cline set it up from the README alone; server is stable) that need a real test in Cline first. Draft body in section 4 below |
