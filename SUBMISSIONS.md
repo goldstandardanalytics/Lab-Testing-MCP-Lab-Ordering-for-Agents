@@ -15,13 +15,13 @@ Done through the owner's Chrome (signed in with GitHub as `goldstandardanalytics
 | # | Listing | Status | Link / detail |
 | --- | --- | --- | --- |
 | 1 | Official MCP Registry 2.0.2 | Done (by the main session; 2.0.1 was published first, 2.0.2 carries the renamed repository URL) | https://registry.modelcontextprotocol.io/v0.1/servers?search=com.goldstandardanalytics |
-| 2 | Glama claim + test profile | **Pending site change, then owner click** | Connector auto-listed: https://glama.ai/mcp/connectors/com.goldstandardanalytics/lab-testing . A Glama account exists (signed in with GitHub as goldstandardanalytics) and the claim dialog is open. Glama verifies by fetching `https://www.goldstandardanalytics.com/api/mcp/.well-known/glama.json` (public GET, no auth, no redirect, handled before the MCP handler) which must return `{"$schema":"https://glama.ai/mcp/schemas/connector.json","claim":"<token from the claim panel>"}`. The token is in the owner notes, not in this public repo. Then click "Check endpoint file", then Admin > Test Profile. The `glama.json` maintainer login is still a placeholder. |
+| 2 | Glama claim + test profile | **Claimed** (ownership verified 9 Dec by DNS TXT `_glama-claim.goldstandardanalytics.com`) | https://glama.ai/mcp/connectors/com.goldstandardanalytics/lab-testing . Still to do: Admin > Test Profile with the reviewer sandbox account, so the hourly health check passes |
 | 3 | Grok Build community directory | **Submitted** | https://grok-build.directory/plugins/gold-standard-analytics (listed after its security scan; scan was running). GitHub OAuth authorized for "Cursor Directory" (email read-only) |
 | 3b | Grok marketplace official form | **Pending owner** | Filled, not submitted: it has a required attestation "I've tested it locally and in the app" and says submitting agrees to the Publisher Terms. Test the install in Cursor (deeplink in the README), tick the box and click Submit in the open tab "Submit a plugin \| Grok" |
 | 4 | Antigravity interest form | **Pending owner** | Filled through page 3; the last page needs "Yes" to commit the company to Google's plugin guidelines. Click Yes and Submit in the open "Antigravity Plugin Interest Form" tab (form answers use team@goldstandardanalytics.com, not a personal Google account) |
 | 5 | mcpservers.org | **Submitted** (free plan) | Review within 2 weeks; approval email goes to team@ |
 | 6 | mcp.tc | **Listed** | Status page https://mcp.tc/s/yrhyraZ7KCf7gu7m shows Queued, Checking, Reviewing and Listed all done (checked later on 9 Dec) |
-| 7 | API Tracker | **Pending owner** | Filled as an MCP server listing and requested the email verification link, sent to team@goldstandardanalytics.com: click it to send the submission. The API listing (type API) is not filed yet |
+| 7 | API Tracker | **Submitted** (MCP server listing; email verified 9 Dec, reference 5fdf6b811f6b46ba2ed43ac2) | Editorial review. The API-type listing is not filed yet |
 | 8 | APIs.guru | **Submitted** | Issue https://github.com/APIs-guru/openapi-directory/issues/5090 |
 | 9 | Kiro registry | **Pending owner** | Form filled, not submitted (submit means agreeing to the Kiro Registry Publisher Terms). The README now carries the "Add to Kiro" link, privacy and support links the form requires. Review the open "Share what you've built \- Kiro" tab (logo already uploaded) and click Submit |
 | 10 | MCP Market | Skipped | The only option on the form is the $29 paid listing; no free path visible |
@@ -55,7 +55,7 @@ Done through the owner's Chrome (signed in with GitHub as `goldstandardanalytics
 | # | Listing | Where | Needs | Effort |
 | --- | --- | --- | --- | --- |
 | 1 | Official MCP Registry, version 2.0.2 | `mcp-publisher` | Public repo; DNS key (done); §2.1 | 10 min |
-| 2 | Glama claim + test profile | glama.ai | Public repo; `glama.json` login | 20 min |
+| 2 | Glama claim + test profile | **Claimed** (ownership verified 9 Dec by DNS TXT `_glama-claim.goldstandardanalytics.com`) | https://glama.ai/mcp/connectors/com.goldstandardanalytics/lab-testing . Still to do: Admin > Test Profile with the reviewer sandbox account, so the hourly health check passes |
 | 3 | GitHub MCP Registry (and VS Code gallery) | email | Registry entry with `repository` | 5 min |
 | 4 | Anthropic connector, then plugin bundle | claude.ai/directory/manage | Paid plan; reduced profile; sandbox; firewall | 1–2 h |
 | 5 | Grok Build marketplace + grok-build.directory | forms | Public repo | 20 min |
