@@ -35,7 +35,7 @@ Done through the owner's Chrome (signed in with GitHub as `goldstandardanalytics
 | 17 | Cline | **Pending owner** | The issue template has two required attestations (Cline set it up from the README alone; server is stable) that need a real test in Cline first. Draft body in section 4 below |
 | 18 | Microsoft MCP Center | **Commented** | https://github.com/Azure/mcp-center/issues/4#issuecomment-7560586546 |
 | 19 | awesome-remote-mcp-servers | Skipped | Needs the Glama listing claimed and a link back to it from the GSA website first |
-| 20 | Anthropic connector + plugin | **Portal probed, not submitted** (waits for PR #352 live + reviewer account) | Section 6 lists the exact fields still open |
+| 20 | Anthropic connector (portal) | **Filled through step 6, not submitted** (9 Dec, after #352 went live) | Open Chrome tab "Submit an MCP connector \| Submissions - Claude" (draft kept only while the tab stays open). The Claude edition was added as a custom connector in the owner's Claude Settings (URL only, never signed in): 28 tools, 25 read-only, 3 write, no annotation flags. Section 6 lists what is left. The plugin bundle (with skills) is a separate submission, not started |
 | 21 | ChatGPT directory, WooCommerce.com | Held | Owner decision; see the report sections I2 and I3 |
 | 22 | APIs.io | **Filled, owner click pending** (CAPTCHA) | https://apis.io/add/ is filled in the open "Add API \| APIs.io" tab (APIs.json URL `/apis.json`, docs, notes with OpenAPI, MCP, server card, llms.txt; newsletter box unticked). It has a Cloudflare "Verify you are human" check that must be ticked by a person, then click Send to apis.io. Alternative: email info@apis.io with the same text |
 | 23 | GitHub MCP Registry, Langdock, mcp.directory | **Emails drafted** | Section 3 below; not sent |
@@ -293,21 +293,21 @@ Title: `[Server Submission]: Gold Standard Analytics`. GitHub Repository URL: `h
 6. **Cline:** test an install in Cline, then file the issue from section 4.
 7. **Later:** awesome-remote-mcp-servers (after the Glama claim and a Glama link on the GSA website), APIs.io (after `apis.json` is live), Anthropic and the plugin bundle (after the reduced profile), the API-type listing on API Tracker, and a `SECURITY.md` or `security.txt` (Docker's template asks for a security contact).
 
-## 6. Anthropic and OpenAI: forms probed, stopped before submit
+## 6. Anthropic and OpenAI: where each form stands (9 Dec, after #352 went live)
 
-Both portals were opened in the owner's Chrome on 9 Dec (signed in as the owner; nothing typed into a live form, nothing uploaded). Everything in `marketplace/anthropic/SUBMISSION.md` and `marketplace/openai/SUBMISSION.md` of PR #352 is the source for the answers.
+PR #352 is live: `/api/mcp/claude` and `/api/mcp/chatgpt` answer, the server cards, `ai-catalog.json`, `apis.json`, the protected-resource metadata for the Claude edition and `/developers/docs/directory-connectors` all return 200. Source text for the answers: `marketplace/anthropic/SUBMISSION.md` and `marketplace/openai/SUBMISSION.md` in PR #352.
 
-**Anthropic** (`claude.ai/directory/manage` > Submit new > MCP connector; seven steps: Source, Content, Listing, Test & launch, Data handling, Compliance, Review and submit).
-- Step 1 needs a live server URL that is already added as a custom connector in the owner's own Claude settings. `https://www.goldstandardanalytics.com/api/mcp/claude` is not live until #352 merges, so the form stopped there.
-- Waiting on #352 being live: the Claude edition URL, `/.well-known/oauth-protected-resource/api/mcp/claude`, the docs page `/developers/docs/directory-connectors`, the firewall bypass for the new path and Anthropic's `160.79.104.0/21`.
-- Waiting on the reviewer account: the Test & launch step (reviewers ask for it by email; never type it into the portal). The owner creates it, then puts its customer id in `AGENT_SANDBOX_CUSTOMER_IDS`.
-- Owner decisions in the form: categories (portal-only list), company legal name (`Gold Standard Analytics LLC` per the site's structured data), the seven compliance acknowledgements (read each; the notes in PR #352 map them to facts), the free-vs-paid plan the submitter is on (the owner's account shows Ultra).
-- Ready to paste once live: name, one-liner, 1,623-character description, example prompts, slug `gold-standard-analytics`, icon `assets/icon-512.png`, auth "Required when the server asks", privacy, support, docs.
+**Anthropic** (`claude.ai/directory/manage` > Submit new > MCP connector, seven steps). Filled in the open tab, nothing submitted:
+1. Source: Claude edition connected (28 tools, 1 resource), "Required when the server asks", OAuth with Client ID Metadata Document.
+2. Content: tool review, nothing flagged (25 read-only, 3 write).
+3. Listing: name, 173-character one-liner, 1,623-character description, categories Data & Analytics and Commerce & Shopping (the portal list has no Business or Research; Health & Life Sciences was left off on purpose, change if wanted), docs, support `team@goldstandardanalytics.com`, privacy.
+4. Test & launch: three use cases with prompts, prerequisites, "Read and write". **Left unticked: "I have run every tool via MCP Inspector or as a custom connector in Claude" (optional attestation; only someone who did that should tick it).**
+5. Data handling: we own the API; personal health data No; sponsored content No.
+6. Compliance: company `Gold Standard Analytics LLC`, website, contact Jacob Birsinger and `team@goldstandardanalytics.com` (replaced the prefilled `info@chainhaven.co`), reviewer notes. **Left for the owner: the seven policy acknowledgements** (developer guidelines read; first-party APIs; no money, crypto or financial-asset transfer; no AI-generated images, video or audio; tool descriptions free of instructions to models; no conversation data beyond function; public docs live by publish date) and step 7, Review and submit.
+- **Reviewer account:** reviewers ask for a test account during Verified review; the owner creates the sandbox account (password) and its customer id goes into `AGENT_SANDBOX_CUSTOMER_IDS` in Vercel. The form's notes say reviewers get it by email.
+- If the tab was closed, the draft is gone; redo it from the table above (about ten minutes). The connector stays in Claude Settings > Connectors until removed.
 
-**OpenAI** (`platform.openai.com/plugins`, Personal org; needs a ZIP of `marketplace/openai/package` and an automated scan of the live `/api/mcp/chatgpt`).
-- Waiting on #352 live: the ChatGPT edition URL (11 read-only tools) and the package ZIP.
-- Waiting on the owner: organization identity verification (individual or business), the domain-verification challenge token (it only appears after a submission is started; set `OPENAI_APPS_CHALLENGE_TOKEN` in Vercel and redeploy), the reviewer account for the Review details step, a walkthrough video of the five positive test cases, release notes.
-- Policy risk stays high (guidelines bar regulated drugs and services-as-commerce; the catalog lists peptide names): submit last and only on an explicit owner decision.
+**OpenAI** (`platform.openai.com/plugins`, Personal org). **Blocked: "You need a verified developer identity before you can create or upload a plugin."** Only the owner can do identity verification (individual or business). After that: upload the package ZIP (built from `main`: `plugin.json`, `mcp.json`, two assets, two skills; kept in the session scratchpad, rebuild with the zip command in PR #352's `marketplace/openai/SUBMISSION.md`), copy the domain-challenge token from the submission into `OPENAI_APPS_CHALLENGE_TOKEN` in Vercel and redeploy, fix scan findings, add the reviewer account and notes, a walkthrough video of the five test cases, and release notes. Policy risk stays high (regulated drugs, services-as-commerce): decide before submitting.
 
 ## 7. Perplexity connector form: draft answers (not submitted)
 
