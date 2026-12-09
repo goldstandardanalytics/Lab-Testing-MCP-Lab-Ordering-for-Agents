@@ -1,0 +1,46 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "gold-standard-analytics",
+  "version": "2.0.1",
+  "description": "Work with Gold Standard Analytics, a testing laboratory in Houston: browse tests and prices, get quotes, place and track orders, read results and verify certificates of analysis.",
+  "author": {
+    "name": "Gold Standard Analytics",
+    "email": "team@goldstandardanalytics.com",
+    "url": "https://www.goldstandardanalytics.com"
+  },
+  "homepage": "https://www.goldstandardanalytics.com",
+  "repository": "https://github.com/goldstandardanalytics/lab-testing-mcp",
+  "license": "MIT",
+  "keywords": [
+    "laboratory",
+    "lab testing",
+    "analytical testing",
+    "certificate of analysis",
+    "COA verification",
+    "quality control"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Gold Standard Analytics",
+        "shortDescription": "Order lab tests, verify COAs",
+        "longDescription": "Gold Standard Analytics (GSA) is an analytical testing laboratory in Houston, Texas. This plugin gives an AI assistant the access a signed-in customer has on goldstandardanalytics.com: browse the test catalog and list prices, get server-priced quotes, track orders stage by stage, read published certificates of analysis (COAs) and verify any GSA certificate by accession number. Every change needs your explicit approval and an idempotency key. No medical, dosing or usage advice; no turnaround promises. ISO/IEC 17025 accreditation and DEA registration are in progress.",
+        "developerName": "Gold Standard Analytics",
+        "category": "Business",
+        "capabilities": [],
+        "websiteURL": "https://www.goldstandardanalytics.com",
+        "supportURL": "https://www.goldstandardanalytics.com/contact",
+        "privacyPolicyURL": "https://www.goldstandardanalytics.com/privacy",
+        "termsOfServiceURL": "https://www.goldstandardanalytics.com/terms",
+        "defaultPrompt": [
+          "What tests does Gold Standard Analytics offer for a dietary supplement, and what does each cost?",
+          "Where is my latest order, and which stages are complete?",
+          "Summarize the results on my newest certificate and point out anything outside its specification."
+        ],
+        "brandColor": "#C59D40",
+        "logo": "./assets/icon-512.png",
+        "composerIcon": "./assets/icon-256.png"
+      }
+    }
+  }
+}

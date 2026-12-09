@@ -1,0 +1,26 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "gold-standard-analytics",
+  "displayName": "Gold Standard Analytics",
+  "version": "2.0.1",
+  "description": "Work with Gold Standard Analytics, a testing laboratory in Houston: browse tests and prices, get quotes, place and track orders, read results and verify certificates of analysis.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "What tests does Gold Standard Analytics offer for a dietary supplement?",
+    "Where is my latest order?",
+    "Is this certificate of analysis genuine?"
+  ],
+  "author": {
+    "name": "Gold Standard Analytics",
+    "url": "https://www.goldstandardanalytics.com"
+  },
+  "homepage": "https://www.goldstandardanalytics.com",
+  "repository": "https://github.com/goldstandardanalytics/lab-testing-mcp",
+  "license": "MIT",
+  "keywords": [
+    "lab-testing",
+    "laboratory",
+    "certificate-of-analysis",
+    "mcp"
+  ]
+}

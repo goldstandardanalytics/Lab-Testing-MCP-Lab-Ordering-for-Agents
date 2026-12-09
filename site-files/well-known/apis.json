@@ -1,0 +1,71 @@
+{
+  "aid": "goldstandardanalytics.com:gold-standard-analytics",
+  "name": "Gold Standard Analytics",
+  "description": "Analytical laboratory testing: catalog, quotes, orders, tracking and certificates of analysis through a REST API, webhooks and an MCP server.",
+  "type": "Index",
+  "tags": [
+    "lab-testing",
+    "laboratory",
+    "certificate-of-analysis",
+    "openapi",
+    "mcp"
+  ],
+  "created": "2026-12-09",
+  "modified": "2026-12-09",
+  "url": "https://www.goldstandardanalytics.com/.well-known/apis.json",
+  "specificationVersion": "0.25",
+  "apis": [
+    {
+      "aid": "goldstandardanalytics.com:agent-api-v1",
+      "name": "Gold Standard Analytics Agent API",
+      "description": "REST API and MCP server for the test catalog, quotes, orders, shipments, invoices, certificates of analysis and signed webhooks. OAuth 2.1 (PKCE) or scoped API keys.",
+      "humanURL": "https://www.goldstandardanalytics.com/developers/docs",
+      "baseURL": "https://www.goldstandardanalytics.com/api/v1/agent",
+      "tags": [
+        "lab-testing",
+        "certificate-of-analysis"
+      ],
+      "properties": [
+        {
+          "type": "OpenAPI",
+          "url": "https://www.goldstandardanalytics.com/api/v1/openapi.json"
+        },
+        {
+          "type": "MCPServer",
+          "url": "https://www.goldstandardanalytics.com/api/mcp"
+        },
+        {
+          "type": "MCPServerCard",
+          "url": "https://www.goldstandardanalytics.com/api/mcp/server-card"
+        },
+        {
+          "type": "Documentation",
+          "url": "https://www.goldstandardanalytics.com/developers/docs"
+        },
+        {
+          "type": "AuthorizationServerMetadata",
+          "url": "https://www.goldstandardanalytics.com/.well-known/oauth-authorization-server"
+        },
+        {
+          "type": "ProtectedResourceMetadata",
+          "url": "https://www.goldstandardanalytics.com/.well-known/oauth-protected-resource/api/mcp"
+        },
+        {
+          "type": "PrivacyPolicy",
+          "url": "https://www.goldstandardanalytics.com/privacy"
+        },
+        {
+          "type": "TermsOfService",
+          "url": "https://www.goldstandardanalytics.com/terms"
+        }
+      ]
+    }
+  ],
+  "maintainers": [
+    {
+      "FN": "Gold Standard Analytics",
+      "email": "team@goldstandardanalytics.com",
+      "url": "https://www.goldstandardanalytics.com"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+name: Gold Standard Analytics
+entryKey: obot-gold-standard-analytics
+serverUserType: singleUser
+shortDescription: Browse lab tests, get quotes, track orders and verify certificates of analysis
+description: |
+  Work with [Gold Standard Analytics](https://www.goldstandardanalytics.com/developers/docs/use-with-ai), an analytical testing laboratory in Houston: browse the test catalog and list prices, get server-priced quotes, track orders, read published certificates of analysis and verify any certificate by accession number.
+
+  ## Features
+  - Browse tests, prices and sample requirements
+  - Get quotes and track orders stage by stage
+  - Read certificates of analysis and verify them by accession number
+
+  ## What you'll need to connect
+
+  **Required:**
+  - **Gold Standard Analytics account**: each user signs in through OAuth
+
+metadata:
+  categories: Data & Analytics, Research
+icon: https://www.goldstandardanalytics.com/assets/icon-192.png
+repoURL: https://www.goldstandardanalytics.com/developers/docs/use-with-ai
+runtime: remote
+remoteConfig:
+  fixedURL: https://www.goldstandardanalytics.com/api/mcp

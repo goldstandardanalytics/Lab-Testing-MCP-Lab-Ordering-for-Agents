@@ -1,0 +1,20 @@
+{
+  "name": "gold-standard-analytics",
+  "interface": {
+    "displayName": "Gold Standard Analytics"
+  },
+  "plugins": [
+    {
+      "name": "gold-standard-analytics",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

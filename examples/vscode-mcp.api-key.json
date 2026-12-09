@@ -1,0 +1,19 @@
+{
+  "inputs": [
+    {
+      "type": "promptString",
+      "id": "gsa-api-key",
+      "description": "Gold Standard Analytics API key (gsa_live_…) from Account > Developer API",
+      "password": true
+    }
+  ],
+  "servers": {
+    "gold-standard-analytics": {
+      "type": "http",
+      "url": "https://www.goldstandardanalytics.com/api/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:gsa-api-key}"
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "gold-standard-analytics": {
+      "url": "https://www.goldstandardanalytics.com/api/mcp",
+      "headers": { "Authorization": "Bearer ${env:GSA_API_KEY}" }
+    }
+  }
+}

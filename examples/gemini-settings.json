@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "gold-standard-analytics": {
+      "httpUrl": "https://www.goldstandardanalytics.com/api/mcp"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+# ~/.codex/config.toml (Codex CLI and the Codex IDE extension)
+[mcp_servers.gold-standard-analytics]
+url = "https://www.goldstandardanalytics.com/api/mcp"
+
+# Sign in (OAuth, PKCE): codex mcp login gold-standard-analytics
+# Or use an API key from Account > Developer API instead of OAuth:
+# bearer_token_env_var = "GSA_API_KEY"

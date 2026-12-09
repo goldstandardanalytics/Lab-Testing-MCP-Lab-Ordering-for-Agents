@@ -1,0 +1,21 @@
+{
+  "name": "gold-standard-analytics",
+  "description": "Gold Standard Analytics: the MCP server and skills for ordering lab testing, tracking orders and verifying certificates of analysis.",
+  "owner": {
+    "name": "Gold Standard Analytics",
+    "email": "team@goldstandardanalytics.com",
+    "url": "https://www.goldstandardanalytics.com"
+  },
+  "plugins": [
+    {
+      "name": "gold-standard-analytics",
+      "source": "./",
+      "description": "Work with Gold Standard Analytics, a testing laboratory in Houston: browse tests and prices, get quotes, place and track orders, read results and verify certificates of analysis.",
+      "category": "research",
+      "tags": [
+        "lab-testing",
+        "mcp"
+      ]
+    }
+  ]
+}

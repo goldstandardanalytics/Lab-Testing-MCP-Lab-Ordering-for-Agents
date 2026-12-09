@@ -1,0 +1,33 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+  "name": "com.goldstandardanalytics/lab-testing",
+  "version": "2.0.1",
+  "description": "Quote, order and track analytical lab testing, read results and verify certificates of analysis.",
+  "title": "Gold Standard Analytics",
+  "websiteUrl": "https://www.goldstandardanalytics.com/developers/docs",
+  "repository": {
+    "url": "https://github.com/goldstandardanalytics/lab-testing-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://www.goldstandardanalytics.com/assets/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.goldstandardanalytics.com/api/mcp",
+      "supportedProtocolVersions": [
+        "2025-03-26",
+        "2025-06-18",
+        "2025-11-25",
+        "2026-07-28"
+      ]
+    }
+  ]
+}

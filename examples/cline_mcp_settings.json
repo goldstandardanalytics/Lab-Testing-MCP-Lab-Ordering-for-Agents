@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "gold-standard-analytics": {
+      "type": "streamableHttp",
+      "url": "https://www.goldstandardanalytics.com/api/mcp"
+    }
+  }
+}
