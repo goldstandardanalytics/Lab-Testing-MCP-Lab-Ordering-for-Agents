@@ -1,6 +1,6 @@
 # Submissions: what to do, in what order
 
-Nothing in this repository has been submitted anywhere. These are the exact steps, URLs and ready-to-paste values for the owner. Long descriptions are in [submissions/listing-copy.md](submissions/listing-copy.md): the **directory profile** text for listings whose connection uses the reduced permission set, the **full profile** text for developer directories. Research behind every listing: the report `Connector-Marketplaces-2026-12-09.md` (Marketing and Advertising folder), section letters in brackets below.
+Most listings below were submitted on 9 Dec 2026 (see the status table); the rest wait on the owner or on the website session. These are the exact steps, URLs and ready-to-paste values. Long descriptions are in [submissions/listing-copy.md](submissions/listing-copy.md): the **directory profile** text for listings whose connection uses the reduced permission set, the **full profile** text for developer directories. Research behind every listing: the report `Connector-Marketplaces-2026-12-09.md` (Marketing and Advertising folder), section letters in brackets below.
 
 Common values: name `Gold Standard Analytics`; server URL `https://www.goldstandardanalytics.com/api/mcp`; repository `https://github.com/goldstandardanalytics/Lab-Testing-MCP-Lab-Ordering-for-Agents`; docs `https://www.goldstandardanalytics.com/developers/docs/use-with-ai`; privacy `https://www.goldstandardanalytics.com/privacy`; terms `https://www.goldstandardanalytics.com/terms`; support `team@goldstandardanalytics.com` (no phone number, by rule); one-liner (96) `Quote, order and track analytical lab testing, read results and verify certificates of analysis.`; icons in `assets/` (512, 400, 256, 128, 64, 48; light and dark marks).
 
@@ -8,7 +8,7 @@ Common values: name `Gold Standard Analytics`; server URL `https://www.goldstand
 
 The public repository was renamed to **`goldstandardanalytics/Lab-Testing-MCP-Lab-Ordering-for-Agents`** (exact case): https://github.com/goldstandardanalytics/Lab-Testing-MCP-Lab-Ordering-for-Agents . GitHub redirects the old `lab-testing-mcp` path, which keeps already-submitted forms working (they are left as submitted); every file in this repository, the registry entry (`server.json` 2.0.2) and the open third-party pull requests now use the new URL. Version 2.0.2 of the manifests and skills matches `server.json`.
 
-## Status (updated 9 Dec 2026, after the first submission pass)
+## Status (updated 9 Dec 2026, after the second pass: agent clients, skills and more directories)
 
 Done through the owner's Chrome (signed in with GitHub as `goldstandardanalytics`) and `gh` as Chain-Haven. Nothing was paid, no password typed, no email sent. "Pending owner" means a form is filled and waiting in an open Chrome tab, or an owner click or site change is needed.
 
@@ -18,7 +18,7 @@ Done through the owner's Chrome (signed in with GitHub as `goldstandardanalytics
 | 2 | Glama claim + test profile | **Claimed** (ownership verified 9 Dec by DNS TXT `_glama-claim.goldstandardanalytics.com`) | https://glama.ai/mcp/connectors/com.goldstandardanalytics/lab-testing . Still to do: Admin > Test Profile with the reviewer sandbox account, so the hourly health check passes |
 | 3 | Grok Build community directory | **Submitted** | https://grok-build.directory/plugins/gold-standard-analytics (listed after its security scan; scan was running). GitHub OAuth authorized for "Cursor Directory" (email read-only) |
 | 3b | Grok marketplace official form | **Pending owner** | Filled, not submitted: it has a required attestation "I've tested it locally and in the app" and says submitting agrees to the Publisher Terms. Test the install in Cursor (deeplink in the README), tick the box and click Submit in the open tab "Submit a plugin \| Grok" |
-| 4 | Antigravity interest form | **Pending owner** | Filled through page 3; the last page needs "Yes" to commit the company to Google's plugin guidelines. Click Yes and Submit in the open "Antigravity Plugin Interest Form" tab (form answers use team@goldstandardanalytics.com, not a personal Google account) |
+| 4 | Antigravity interest form | **Submitted** (9 Dec, owner said yes to the commitment) | Google Form confirmed "Your response has been recorded"; answers used team@goldstandardanalytics.com. Google replies by email, if at all |
 | 5 | mcpservers.org | **Submitted** (free plan) | Review within 2 weeks; approval email goes to team@ |
 | 6 | mcp.tc | **Listed** | Status page https://mcp.tc/s/yrhyraZ7KCf7gu7m shows Queued, Checking, Reviewing and Listed all done (checked later on 9 Dec) |
 | 7 | API Tracker | **Submitted** (MCP server listing; email verified 9 Dec, reference 5fdf6b811f6b46ba2ed43ac2) | Editorial review. The API-type listing is not filed yet |
@@ -34,10 +34,18 @@ Done through the owner's Chrome (signed in with GitHub as `goldstandardanalytics
 | 17 | Cline | **Pending owner** | The issue template has two required attestations (Cline set it up from the README alone; server is stable) that need a real test in Cline first. Draft body in section 4 below |
 | 18 | Microsoft MCP Center | **Commented** | https://github.com/Azure/mcp-center/issues/4#issuecomment-7560586546 |
 | 19 | awesome-remote-mcp-servers | Skipped | Needs the Glama listing claimed and a link back to it from the GSA website first |
-| 20 | Anthropic connector + plugin | Skipped (waits for the reduced-profile PR) | |
+| 20 | Anthropic connector + plugin | **Portal probed, not submitted** (waits for PR #352 live + reviewer account) | Section 6 lists the exact fields still open |
 | 21 | ChatGPT directory, WooCommerce.com | Held | Owner decision; see the report sections I2 and I3 |
 | 22 | APIs.io | Skipped | Waits until `apis.json` is live on the site |
 | 23 | GitHub MCP Registry, Langdock, mcp.directory | **Emails drafted** | Section 3 below; not sent |
+| 24 | AgentShare | **Submitted** (9 Dec) | https://agentshare.dev/registry ; 24 to 48 h review. The private owner-key status link is in the owner notes folder, not in git |
+| 25 | Hermes (Nous Research) plugin catalog | **PR open** (as Chain-Haven) | https://github.com/NousResearch/hermes-agent/pull/166931 : one file `plugin-catalog/gold-standard-analytics.yaml`, sha pinned to `458e9356cf80cc6a03ea7833e21d5a5384f8db0b` (tag v2.0.2), rule-13 disclosures in the description. `hermes plugins validate` passed with one warning (the `extensions` block in `plugin.json`). Maintainers may want a `hermes mcp add` demo; re-pin the sha if the repo changes before merge |
+| 26 | ClawHub (OpenClaw) skills | **Pending owner** | Import-from-GitHub flow is filled in the open "Import from GitHub \| ClawHub" tab: the five `skills/` entries, display names \"GSA: choose a lab test\" etc., slugs `gsa-*`. The last step needs the owner to tick \"I have the rights to publish these skills under MIT-0\" (ClawHub licenses every skill MIT-0; this repo is MIT) and click Publish selected. The CLI route (`clawhub login`) was declined because it creates a full API token |
+| 27 | AgenticSkills | **Submitted** twice (9 Dec): MCP server entry and one skills entry | Triaged weekly; no reply expected |
+| 28 | Perplexity connector form | **Not submitted** | 70-question partner form (security, data retention, test access, three owner contacts, support commitments). Draft answers in section 7; blockers: reviewer sandbox account, security and incident contacts, retention and hosting-region facts |
+| 29 | Launch MCP, MCP Pub | **Not found** | Searches on 9 Dec found no directory with either name; nothing to submit |
+| 30 | PlugMCP, Socketlist, MCP Station, mcp.directory | Auto-ingest from the official registry | Not visible yet (some pages are JavaScript-rendered, so unverified). Glama and the registry itself list the server |
+| 31 | Skipped, need account, terms or money | MCP Hunter, Stork.AI, Vibenate, MCP Marketplace, skills.sh listing, `gh skill publish`, MCPize (managed-hosting marketplace, GSA hosts itself) | Revisit only if the owner wants them |
 
 ## 0. Do these first
 
@@ -247,6 +255,23 @@ All from team@goldstandardanalytics.com.
 
 **4. Optional, to mcp-review@anthropic.com, before the Anthropic submission**: the text in section 2.4.
 
+
+## 3b. Drafted correction emails (repository URL), not sent
+
+The repository was renamed after these two were submitted. GitHub redirects the old path, so nothing breaks; send these only if you want the listings to show the new URL. mcp.tc shows no repository URL, and the APIs.guru issue and the grok-build.directory entry (locked to its GitHub import) keep the old one behind the redirect.
+
+**To apitracker@apideck.com** (submission reference 5fdf6b811f6b46ba2ed43ac2, not yet published; the Update profile route needs a published profile URL):
+
+> Subject: Repository URL correction for MCP server submission 5fdf6b811f6b46ba2ed43ac2
+>
+> Hello, our MCP server submission (Gold Standard Analytics, endpoint https://www.goldstandardanalytics.com/api/mcp) lists the repository https://github.com/goldstandardanalytics/lab-testing-mcp . The repository was renamed; please use https://github.com/goldstandardanalytics/Lab-Testing-MCP-Lab-Ordering-for-Agents . Contact: team@goldstandardanalytics.com. Thank you, Gold Standard Analytics
+
+**To contact@mcpservers.org** (pending review, no edit route):
+
+> Subject: Repository URL correction for the Gold Standard Analytics submission
+>
+> Hello, we submitted Gold Standard Analytics (remote MCP server, https://www.goldstandardanalytics.com/api/mcp) on the free plan with the repository link https://github.com/goldstandardanalytics/lab-testing-mcp . The repository was renamed; please use https://github.com/goldstandardanalytics/Lab-Testing-MCP-Lab-Ordering-for-Agents . Thank you, Gold Standard Analytics (team@goldstandardanalytics.com)
+
 ## 4. Draft issue body for Cline (after a real install test in Cline)
 
 Title: `[Server Submission]: Gold Standard Analytics`. GitHub Repository URL: `https://github.com/goldstandardanalytics/Lab-Testing-MCP-Lab-Ordering-for-Agents`. Logo: `https://raw.githubusercontent.com/goldstandardanalytics/Lab-Testing-MCP-Lab-Ordering-for-Agents/main/assets/icon-400.png` (400x400 PNG). Tick both checkboxes only after Cline has installed it from `llms-install.md` alone. Additional information: `Official remote MCP server of Gold Standard Analytics, an analytical testing laboratory in Houston: catalog, quotes, order tracking and certificate verification. Streamable HTTP with OAuth 2.1 (PKCE); an API key is the alternative. No local install.`
@@ -254,9 +279,45 @@ Title: `[Server Submission]: Gold Standard Analytics`. GitHub Repository URL: `h
 ## 5. Owner actions (from the first submission pass)
 
 1. **Site (agent-platform session):** serve the Glama claim JSON at `https://www.goldstandardanalytics.com/api/mcp/.well-known/glama.json` (token in the owner notes), then click "Check endpoint file" in the open Glama tab; add Admin > Test Profile credentials.
-2. **Click through the filled forms in the open Chrome tabs:** Grok marketplace (after testing in Cursor), Antigravity (last page commitment), Kiro (publisher terms). Click the verification link in team@'s inbox for API Tracker.
+2. **Click through the filled forms in the open Chrome tabs:** Grok marketplace (after testing in Cursor), Kiro (publisher terms), ClawHub (tick the MIT-0 rights box, Publish selected). Antigravity is already submitted. Click the verification link in team@'s inbox for API Tracker.
 3. **LobeHub:** run the four `market-cli` commands under item 11 (needs Node 22+ and a sign-in).
 4. **Send the three emails** in section 3 (after reviewing them).
 5. **Watch the four PRs and the APIs.guru issue** for maintainer comments; Docker CI needs a maintainer to approve the first run; Docker may ask for test credentials through https://forms.gle/6Lw3nsvu2d6nFg8e6 (never in the PR).
 6. **Cline:** test an install in Cline, then file the issue from section 4.
 7. **Later:** awesome-remote-mcp-servers (after the Glama claim and a Glama link on the GSA website), APIs.io (after `apis.json` is live), Anthropic and the plugin bundle (after the reduced profile), the API-type listing on API Tracker, and a `SECURITY.md` or `security.txt` (Docker's template asks for a security contact).
+
+## 6. Anthropic and OpenAI: forms probed, stopped before submit
+
+Both portals were opened in the owner's Chrome on 9 Dec (signed in as the owner; nothing typed into a live form, nothing uploaded). Everything in `marketplace/anthropic/SUBMISSION.md` and `marketplace/openai/SUBMISSION.md` of PR #352 is the source for the answers.
+
+**Anthropic** (`claude.ai/directory/manage` > Submit new > MCP connector; seven steps: Source, Content, Listing, Test & launch, Data handling, Compliance, Review and submit).
+- Step 1 needs a live server URL that is already added as a custom connector in the owner's own Claude settings. `https://www.goldstandardanalytics.com/api/mcp/claude` is not live until #352 merges, so the form stopped there.
+- Waiting on #352 being live: the Claude edition URL, `/.well-known/oauth-protected-resource/api/mcp/claude`, the docs page `/developers/docs/directory-connectors`, the firewall bypass for the new path and Anthropic's `160.79.104.0/21`.
+- Waiting on the reviewer account: the Test & launch step (reviewers ask for it by email; never type it into the portal). The owner creates it, then puts its customer id in `AGENT_SANDBOX_CUSTOMER_IDS`.
+- Owner decisions in the form: categories (portal-only list), company legal name (`Gold Standard Analytics LLC` per the site's structured data), the seven compliance acknowledgements (read each; the notes in PR #352 map them to facts), the free-vs-paid plan the submitter is on (the owner's account shows Ultra).
+- Ready to paste once live: name, one-liner, 1,623-character description, example prompts, slug `gold-standard-analytics`, icon `assets/icon-512.png`, auth "Required when the server asks", privacy, support, docs.
+
+**OpenAI** (`platform.openai.com/plugins`, Personal org; needs a ZIP of `marketplace/openai/package` and an automated scan of the live `/api/mcp/chatgpt`).
+- Waiting on #352 live: the ChatGPT edition URL (11 read-only tools) and the package ZIP.
+- Waiting on the owner: organization identity verification (individual or business), the domain-verification challenge token (it only appears after a submission is started; set `OPENAI_APPS_CHALLENGE_TOKEN` in Vercel and redeploy), the reviewer account for the Review details step, a walkthrough video of the five positive test cases, release notes.
+- Policy risk stays high (guidelines bar regulated drugs and services-as-commerce; the catalog lists peptide names): submit last and only on an explicit owner decision.
+
+## 7. Perplexity connector form: draft answers (not submitted)
+
+https://pplx.ai/connector-form-submission (Google Form, eight pages, about 70 questions, no passwords or tokens allowed in it; "we'll email you if your requested connector goes live"). It asks for security, retention and support commitments that the owner must confirm, so it was not filled in. Answers ready from known facts:
+
+| Field | Answer |
+| --- | --- |
+| Company / legal entity / website / HQ | Gold Standard Analytics / Gold Standard Analytics LLC / https://www.goldstandardanalytics.com / United States (Houston, TX) |
+| Stage | Private, 1 to 50 employees (confirm) |
+| Primary users | Peptide and supplement brands, labs, compounding pharmacies, researchers ordering analytical testing |
+| Production MCP endpoint | https://www.goldstandardanalytics.com/api/mcp (Streamable HTTP; reduced Claude and ChatGPT editions at /api/mcp/claude and /api/mcp/chatgpt after PR #352) |
+| Docs | https://www.goldstandardanalytics.com/developers/docs/use-with-ai ; repo https://github.com/goldstandardanalytics/Lab-Testing-MCP-Lab-Ordering-for-Agents |
+| Authentication | OAuth 2.1, PKCE S256, dynamic client registration and client-ID metadata documents; API key (`gsa_live_...`) as an alternative; authorization URL https://www.goldstandardanalytics.com/oauth/authorize |
+| Endpoint model | Universal endpoint |
+| Tools | 120 tools on the full endpoint (78 read-only, 42 that change data, 6 destructive); the directory editions are smaller subsets |
+| Data categories | Account and order data (names, email, addresses), certificate-of-analysis results; no payment card numbers; no health data about people |
+| Privacy / terms / support | https://www.goldstandardanalytics.com/privacy ; https://www.goldstandardanalytics.com/terms ; team@goldstandardanalytics.com (no phone, by rule) |
+| Catalog name and description | Gold Standard Analytics; the one-liner and description in `submissions/listing-copy.md` |
+| Brand assets | `assets/` (512, 400, 256 px; light and dark marks) |
+| **Owner must supply** | MCP protocol version implemented; rate limits and retry guidance; versioning and deprecation policy; data retention, deletion and hosting regions; security certifications (none claimed here); sandbox test access (the reviewer account, through the form's secure method, not in text); technical, OAuth, security, business and support contact names; incident-response commitment; the attestations ("authorized to submit", "information is accurate") |
