@@ -22,6 +22,7 @@ Done through the owner's Chrome (signed in with GitHub as `goldstandardanalytics
 | 5 | mcpservers.org | **Submitted** (free plan) | Review within 2 weeks; approval email goes to team@ |
 | 6 | mcp.tc | **Listed** | Status page https://mcp.tc/s/yrhyraZ7KCf7gu7m shows Queued, Checking, Reviewing and Listed all done (checked later on 9 Dec) |
 | 7 | API Tracker | **Submitted** (MCP server listing; email verified 9 Dec, reference 5fdf6b811f6b46ba2ed43ac2) | Editorial review. The API-type listing is not filed yet |
+| 7b | API Tracker, API-type listing | **Submitted, email verification pending** | "Gold Standard Analytics Agent API" (OpenAPI https://www.goldstandardanalytics.com/api/v1/openapi.json); the verification link was sent to team@goldstandardanalytics.com on 9 Dec: click it, as for the first listing |
 | 8 | APIs.guru | **Submitted** | Issue https://github.com/APIs-guru/openapi-directory/issues/5090 |
 | 9 | Kiro registry | **Pending owner** | Form filled, not submitted (submit means agreeing to the Kiro Registry Publisher Terms). The README now carries the "Add to Kiro" link, privacy and support links the form requires. Review the open "Share what you've built \- Kiro" tab (logo already uploaded) and click Submit |
 | 10 | MCP Market | Skipped | The only option on the form is the $29 paid listing; no free path visible |
@@ -36,7 +37,7 @@ Done through the owner's Chrome (signed in with GitHub as `goldstandardanalytics
 | 19 | awesome-remote-mcp-servers | Skipped | Needs the Glama listing claimed and a link back to it from the GSA website first |
 | 20 | Anthropic connector + plugin | **Portal probed, not submitted** (waits for PR #352 live + reviewer account) | Section 6 lists the exact fields still open |
 | 21 | ChatGPT directory, WooCommerce.com | Held | Owner decision; see the report sections I2 and I3 |
-| 22 | APIs.io | Skipped | Waits until `apis.json` is live on the site |
+| 22 | APIs.io | **Filled, owner click pending** (CAPTCHA) | https://apis.io/add/ is filled in the open "Add API \| APIs.io" tab (APIs.json URL `/apis.json`, docs, notes with OpenAPI, MCP, server card, llms.txt; newsletter box unticked). It has a Cloudflare "Verify you are human" check that must be ticked by a person, then click Send to apis.io. Alternative: email info@apis.io with the same text |
 | 23 | GitHub MCP Registry, Langdock, mcp.directory | **Emails drafted** | Section 3 below; not sent |
 | 24 | AgentShare | **Submitted** (9 Dec) | https://agentshare.dev/registry ; 24 to 48 h review. The private owner-key status link is in the owner notes folder, not in git |
 | 25 | Hermes (Nous Research) plugin catalog | **PR open** (as Chain-Haven) | https://github.com/NousResearch/hermes-agent/pull/166931 : one file `plugin-catalog/gold-standard-analytics.yaml`, sha pinned to `458e9356cf80cc6a03ea7833e21d5a5384f8db0b` (tag v2.0.2), rule-13 disclosures in the description. `hermes plugins validate` passed with one warning (the `extensions` block in `plugin.json`). Maintainers may want a `hermes mcp add` demo; re-pin the sha if the repo changes before merge |
@@ -271,6 +272,12 @@ The repository was renamed after these two were submitted. GitHub redirects the 
 > Subject: Repository URL correction for the Gold Standard Analytics submission
 >
 > Hello, we submitted Gold Standard Analytics (remote MCP server, https://www.goldstandardanalytics.com/api/mcp) on the free plan with the repository link https://github.com/goldstandardanalytics/lab-testing-mcp . The repository was renamed; please use https://github.com/goldstandardanalytics/Lab-Testing-MCP-Lab-Ordering-for-Agents . Thank you, Gold Standard Analytics (team@goldstandardanalytics.com)
+
+**To info@apis.io** (alternative to the CAPTCHA form; one real company per submission):
+
+> Subject: Add Gold Standard Analytics (Agent API and MCP server)
+>
+> Hello, please list Gold Standard Analytics, an analytical testing laboratory in Houston, TX. Website https://www.goldstandardanalytics.com ; APIs.json https://www.goldstandardanalytics.com/apis.json ; documentation https://www.goldstandardanalytics.com/developers/docs . OpenAPI 3.1: https://www.goldstandardanalytics.com/api/v1/openapi.json . Remote MCP server (Streamable HTTP, OAuth 2.1 or API key): https://www.goldstandardanalytics.com/api/mcp ; server card https://www.goldstandardanalytics.com/.well-known/mcp/server-card.json ; llms.txt https://www.goldstandardanalytics.com/llms.txt . Source: https://github.com/goldstandardanalytics/Lab-Testing-MCP-Lab-Ordering-for-Agents . Contact team@goldstandardanalytics.com. Thank you, Gold Standard Analytics
 
 ## 4. Draft issue body for Cline (after a real install test in Cline)
 
