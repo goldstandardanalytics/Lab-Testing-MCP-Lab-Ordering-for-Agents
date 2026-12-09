@@ -133,6 +133,6 @@ Tags: lab-testing, laboratory, certificate-of-analysis, coa, quality-control, re
 - Refunds policy: https://www.goldstandardanalytics.com/refunds
 - Support: team@goldstandardanalytics.com (contact page https://www.goldstandardanalytics.com/contact)
 - API keys: https://www.goldstandardanalytics.com/account/developer
-- Repository: https://github.com/goldstandardanalytics/lab-testing-mcp
+- Repository: https://github.com/goldstandardanalytics/Lab-Testing-MCP-Lab-Ordering-for-Agents
 - Icons: `assets/icon-512.png`, `assets/icon-400.png` (Cline: 400x400 PNG), `assets/icon-256.png`, `assets/mark-light-512.png`, `assets/mark-dark-512.png`
 - Brand color: #C59D40

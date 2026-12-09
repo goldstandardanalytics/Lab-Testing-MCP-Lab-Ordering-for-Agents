@@ -2,7 +2,11 @@
 
 Nothing in this repository has been submitted anywhere. These are the exact steps, URLs and ready-to-paste values for the owner. Long descriptions are in [submissions/listing-copy.md](submissions/listing-copy.md): the **directory profile** text for listings whose connection uses the reduced permission set, the **full profile** text for developer directories. Research behind every listing: the report `Connector-Marketplaces-2026-12-09.md` (Marketing and Advertising folder), section letters in brackets below.
 
-Common values: name `Gold Standard Analytics`; server URL `https://www.goldstandardanalytics.com/api/mcp`; repository `https://github.com/goldstandardanalytics/lab-testing-mcp`; docs `https://www.goldstandardanalytics.com/developers/docs/use-with-ai`; privacy `https://www.goldstandardanalytics.com/privacy`; terms `https://www.goldstandardanalytics.com/terms`; support `team@goldstandardanalytics.com` (no phone number, by rule); one-liner (96) `Quote, order and track analytical lab testing, read results and verify certificates of analysis.`; icons in `assets/` (512, 400, 256, 128, 64, 48; light and dark marks).
+Common values: name `Gold Standard Analytics`; server URL `https://www.goldstandardanalytics.com/api/mcp`; repository `https://github.com/goldstandardanalytics/Lab-Testing-MCP-Lab-Ordering-for-Agents`; docs `https://www.goldstandardanalytics.com/developers/docs/use-with-ai`; privacy `https://www.goldstandardanalytics.com/privacy`; terms `https://www.goldstandardanalytics.com/terms`; support `team@goldstandardanalytics.com` (no phone number, by rule); one-liner (96) `Quote, order and track analytical lab testing, read results and verify certificates of analysis.`; icons in `assets/` (512, 400, 256, 128, 64, 48; light and dark marks).
+
+## Repository rename (9 Dec 2026)
+
+The public repository was renamed to **`goldstandardanalytics/Lab-Testing-MCP-Lab-Ordering-for-Agents`** (exact case): https://github.com/goldstandardanalytics/Lab-Testing-MCP-Lab-Ordering-for-Agents . GitHub redirects the old `lab-testing-mcp` path, which keeps already-submitted forms working (they are left as submitted); every file in this repository, the registry entry (`server.json` 2.0.2) and the open third-party pull requests now use the new URL. Version 2.0.2 of the manifests and skills matches `server.json`.
 
 ## Status (updated 9 Dec 2026, after the first submission pass)
 
@@ -10,7 +14,7 @@ Done through the owner's Chrome (signed in with GitHub as `goldstandardanalytics
 
 | # | Listing | Status | Link / detail |
 | --- | --- | --- | --- |
-| 1 | Official MCP Registry 2.0.1 | Done (by the main session) | https://registry.modelcontextprotocol.io/v0.1/servers?search=com.goldstandardanalytics |
+| 1 | Official MCP Registry 2.0.2 | Done (by the main session; 2.0.1 was published first, 2.0.2 carries the renamed repository URL) | https://registry.modelcontextprotocol.io/v0.1/servers?search=com.goldstandardanalytics |
 | 2 | Glama claim + test profile | **Pending site change, then owner click** | Connector auto-listed: https://glama.ai/mcp/connectors/com.goldstandardanalytics/lab-testing . A Glama account exists (signed in with GitHub as goldstandardanalytics) and the claim dialog is open. Glama verifies by fetching `https://www.goldstandardanalytics.com/api/mcp/.well-known/glama.json` (public GET, no auth, no redirect, handled before the MCP handler) which must return `{"$schema":"https://glama.ai/mcp/schemas/connector.json","claim":"<token from the claim panel>"}`. The token is in the owner notes, not in this public repo. Then click "Check endpoint file", then Admin > Test Profile. The `glama.json` maintainer login is still a placeholder. |
 | 3 | Grok Build community directory | **Submitted** | https://grok-build.directory/plugins/gold-standard-analytics (listed after its security scan; scan was running). GitHub OAuth authorized for "Cursor Directory" (email read-only) |
 | 3b | Grok marketplace official form | **Pending owner** | Filled, not submitted: it has a required attestation "I've tested it locally and in the app" and says submitting agrees to the Publisher Terms. Test the install in Cursor (deeplink in the README), tick the box and click Submit in the open tab "Submit a plugin \| Grok" |
@@ -21,7 +25,7 @@ Done through the owner's Chrome (signed in with GitHub as `goldstandardanalytics
 | 8 | APIs.guru | **Submitted** | Issue https://github.com/APIs-guru/openapi-directory/issues/5090 |
 | 9 | Kiro registry | **Pending owner** | Form filled, not submitted (submit means agreeing to the Kiro Registry Publisher Terms). The README now carries the "Add to Kiro" link, privacy and support links the form requires. Review the open "Share what you've built \- Kiro" tab (logo already uploaded) and click Submit |
 | 10 | MCP Market | Skipped | The only option on the form is the $29 paid listing; no free path visible |
-| 11 | LobeHub | **Pending owner** | Publishing is a CLI flow that needs a LobeHub sign-in and GitHub connect (Node 22+): `npx -y @lobehub/market-cli login`, `npx -y @lobehub/market-cli github connect`, `npx -y @lobehub/market-cli plugin submit https://github.com/goldstandardanalytics/lab-testing-mcp`, then `npx -y @lobehub/market-cli plugin list --output json` |
+| 11 | LobeHub | **Pending owner** | Publishing is a CLI flow that needs a LobeHub sign-in and GitHub connect (Node 22+): `npx -y @lobehub/market-cli login`, `npx -y @lobehub/market-cli github connect`, `npx -y @lobehub/market-cli plugin submit https://github.com/goldstandardanalytics/Lab-Testing-MCP-Lab-Ordering-for-Agents`, then `npx -y @lobehub/market-cli plugin list --output json` |
 | 12 | mcp.so | Skipped | The only option on the form is the $39 paid submission |
 | 13 | Docker MCP Catalog | **PR open** | https://github.com/docker/mcp-registry/pull/8521 (CI needs a Docker maintainer to approve the first run) |
 | 14 | Kilo marketplace | **PR open** | https://github.com/Kilo-Org/kilo-marketplace/pull/1046 |
@@ -37,12 +41,12 @@ Done through the owner's Chrome (signed in with GitHub as `goldstandardanalytics
 
 ## 0. Do these first
 
-1. **Create the public repo** `goldstandardanalytics/lab-testing-mcp`, push `main`, and set: About description `Remote MCP server for Gold Standard Analytics: quote, order and track lab testing, verify certificates of analysis.`; website `https://www.goldstandardanalytics.com/developers/docs`; topics `gemini-cli-extension` (required by the Gemini crawler), `mcp`, `mcp-server`, `model-context-protocol`, `remote-mcp-server`, `lab-testing`, `laboratory`, `certificate-of-analysis`, `coa`, `quality-control`, `openapi`.
+1. **Create the public repo** `goldstandardanalytics/Lab-Testing-MCP-Lab-Ordering-for-Agents`, push `main`, and set: About description `Remote MCP server for Gold Standard Analytics: quote, order and track lab testing, verify certificates of analysis.`; website `https://www.goldstandardanalytics.com/developers/docs`; topics `gemini-cli-extension` (required by the Gemini crawler), `mcp`, `mcp-server`, `model-context-protocol`, `remote-mcp-server`, `lab-testing`, `laboratory`, `certificate-of-analysis`, `coa`, `quality-control`, `openapi`.
 2. **`glama.json`:** `maintainers` must be a real GitHub **user login** (it holds the placeholder `goldstandardanalytics`); edit and commit before claiming.
-3. **Optional `repository.id`** in `server.json`: `gh api repos/goldstandardanalytics/lab-testing-mcp --jq .id` (a string), then bump nothing else.
+3. **Optional `repository.id`** in `server.json`: `gh api repos/goldstandardanalytics/Lab-Testing-MCP-Lab-Ordering-for-Agents --jq .id` (a string), then bump nothing else.
 4. **Reduced-scope directory profile (separate session).** Wherever a listing below says "directory profile URL", paste the reduced-profile URL once it exists; until then the placeholder is `https://www.goldstandardanalytics.com/api/mcp`. Places it goes: the Anthropic connector form (Server URL); the Anthropic plugin bundle (`.mcp.json` in the submitted version: point it at the profile URL, which also makes it the default for everyone who installs the plugin; document the full-profile config in the README for developers); any ChatGPT package (decision pending, see the report's section I2); the Docker, Kilo, Raycast and Obot entries only if you want those users on the reduced set. The README paragraph between `<!-- directory-profile -->` markers and the "reduced profile" sentence in the directory description are only true once the profile ships: check or remove them first.
 5. **Website side** (`site-files/README.md`): serve the server card, `ai-catalog.json`, `apis.json`; fill `info.contact` and `info.termsOfService` in the OpenAPI document; confirm the firewall bypass for `/api/mcp`, `/api/oauth/*`, `/.well-known/*`, the icons, Anthropic's `160.79.104.0/21` and the registry fetcher (`mcp-registry/1.0`); unauthenticated calls keep answering 401. **Do not probe production to test it.**
-6. **Version:** `server.json` is 2.0.1 here; the website's `SERVER_VERSION` in `src/app/api/mcp/route.ts` and the kit's `VERSION` are 2.0.0. Bump them together or accept the mismatch, and regenerate the kit.
+6. **Version:** `server.json` is 2.0.2 here; the website's `SERVER_VERSION` in `src/app/api/mcp/route.ts` and the kit's `VERSION` are 2.0.0. Bump them together or accept the mismatch, and regenerate the kit.
 7. **Reviewer sandbox account** (kit `marketplace/README.md`, "Reviewer sandbox account"): email and password sign-in, no MFA or magic link, in-house reference samples in the Supplements category, low spend caps; hand credentials over only through each portal's reviewer field, never in git.
 8. **Copy check:** nothing may say the connector "never charges a card". A saved-card charge exists behind `payments:charge`; the text in this repo says so.
 
@@ -50,7 +54,7 @@ Done through the owner's Chrome (signed in with GitHub as `goldstandardanalytics
 
 | # | Listing | Where | Needs | Effort |
 | --- | --- | --- | --- | --- |
-| 1 | Official MCP Registry, version 2.0.1 | `mcp-publisher` | Public repo; DNS key (done); §2.1 | 10 min |
+| 1 | Official MCP Registry, version 2.0.2 | `mcp-publisher` | Public repo; DNS key (done); §2.1 | 10 min |
 | 2 | Glama claim + test profile | glama.ai | Public repo; `glama.json` login | 20 min |
 | 3 | GitHub MCP Registry (and VS Code gallery) | email | Registry entry with `repository` | 5 min |
 | 4 | Anthropic connector, then plugin bundle | claude.ai/directory/manage | Paid plan; reduced profile; sandbox; firewall | 1–2 h |
@@ -71,7 +75,7 @@ Auto-listed once the registry entry exists (no action; claim where noted): Glama
 
 ### 2.1 Official MCP Registry [A1]
 
-`server.json` here is version 2.0.1 with `repository`. From the repo root, on a single-user machine (the login passes the private key as an argument; Ed25519 needs OpenSSL 3, not macOS LibreSSL):
+`server.json` here is version 2.0.2 with `repository` (the renamed repository URL). From the repo root, on a single-user machine (the login passes the private key as an argument; Ed25519 needs OpenSSL 3, not macOS LibreSSL):
 
 ```bash
 brew install mcp-publisher
@@ -85,11 +89,11 @@ The website repo's `scripts/publish-mcp-registry.sh login-dns` does the login st
 
 ### 2.2 GitHub MCP Registry [A3]
 
-To `partnerships@github.com`, after 2.0.1 is live with `repository`:
+To `partnerships@github.com`, after 2.0.2 is live with `repository`:
 
 > Subject: Please include com.goldstandardanalytics/lab-testing in the GitHub MCP Registry
 >
-> Hello, Gold Standard Analytics (an analytical testing laboratory in Houston) published its remote MCP server in the official MCP Registry as com.goldstandardanalytics/lab-testing (2.0.1, Streamable HTTP, OAuth 2.1 with PKCE, DCR and CIMD). Source and install configs: https://github.com/goldstandardanalytics/lab-testing-mcp. Docs: https://www.goldstandardanalytics.com/developers/docs/use-with-ai. Could you add it to https://github.com/mcp so it appears in VS Code and Copilot? Contact: team@goldstandardanalytics.com. Thank you.
+> Hello, Gold Standard Analytics (an analytical testing laboratory in Houston) published its remote MCP server in the official MCP Registry as com.goldstandardanalytics/lab-testing (2.0.2, Streamable HTTP, OAuth 2.1 with PKCE, DCR and CIMD). Source and install configs: https://github.com/goldstandardanalytics/Lab-Testing-MCP-Lab-Ordering-for-Agents. Docs: https://www.goldstandardanalytics.com/developers/docs/use-with-ai. Could you add it to https://github.com/mcp so it appears in VS Code and Copilot? Contact: team@goldstandardanalytics.com. Thank you.
 
 VS Code install link meanwhile: `vscode:mcp/install?%7B%22name%22%3A%22gold-standard-analytics%22%2C%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fwww.goldstandardanalytics.com%2Fapi%2Fmcp%22%7D`; after the gallery entry exists: `vscode:mcp/by-name/com.goldstandardanalytics/lab-testing`.
 
@@ -138,22 +142,22 @@ Test first the way reviewers will: claude.ai > Settings > Connectors > Add custo
 
 ### 2.5 Anthropic plugin bundle [B2]
 
-Same portal, Plugin bundle, GitHub repo `goldstandardanalytics/lab-testing-mcp` (public before it goes live; ≤10 submissions per 24 hours per org). It validates `.claude-plugin/plugin.json`, a README of at least 40 words, a license, https MCP URLs, no credentials in headers, no `.mcpb`. Run before submitting: `claude plugin validate . --strict`. Point `.mcp.json` at the directory profile URL first (§0.4). Submit the MCP connector (§2.4) too and pair the two listings. Listing fields come from `plugin.json` (`displayName`, `description`, `homepage`, `documentationUrl`, `supportUrl`, `privacyPolicyUrl`, `termsOfServiceUrl`, `icon`). To distribute with no review, users can run `claude plugin marketplace add goldstandardanalytics/lab-testing-mcp`.
+Same portal, Plugin bundle, GitHub repo `goldstandardanalytics/Lab-Testing-MCP-Lab-Ordering-for-Agents` (public before it goes live; ≤10 submissions per 24 hours per org). It validates `.claude-plugin/plugin.json`, a README of at least 40 words, a license, https MCP URLs, no credentials in headers, no `.mcpb`. Run before submitting: `claude plugin validate . --strict`. Point `.mcp.json` at the directory profile URL first (§0.4). Submit the MCP connector (§2.4) too and pair the two listings. Listing fields come from `plugin.json` (`displayName`, `description`, `homepage`, `documentationUrl`, `supportUrl`, `privacyPolicyUrl`, `termsOfServiceUrl`, `icon`). To distribute with no review, users can run `claude plugin marketplace add goldstandardanalytics/Lab-Testing-MCP-Lab-Ordering-for-Agents`.
 
 ### 2.6 Grok Build (formerly Cursor) marketplace [A10]
 
-- Official marketplace form: https://grok.com/marketplace/submit-a-plugin. Fields: name `Gold Standard Analytics`; work email `team@goldstandardanalytics.com`; organization `Gold Standard Analytics` and handle `goldstandardanalytics`; **MCP server URL or public GitHub repository**: `https://github.com/goldstandardanalytics/lab-testing-mcp`; logo URL: `https://raw.githubusercontent.com/goldstandardanalytics/lab-testing-mcp/main/assets/icon-512.png`; how to test: `Add the server URL, sign in with a Gold Standard Analytics account (a sandbox login is available from team@goldstandardanalytics.com on request) and run: What tests does Gold Standard Analytics offer for a dietary supplement, and what does each cost?`; target Cursor (Grok Bot is marked "coming soon"). Publisher Terms say plugins must be free to users and may be rejected without reasons: the connector is free to install; paid services are ordered on GSA's invoice page (fit unverified).
+- Official marketplace form: https://grok.com/marketplace/submit-a-plugin. Fields: name `Gold Standard Analytics`; work email `team@goldstandardanalytics.com`; organization `Gold Standard Analytics` and handle `goldstandardanalytics`; **MCP server URL or public GitHub repository**: `https://github.com/goldstandardanalytics/Lab-Testing-MCP-Lab-Ordering-for-Agents`; logo URL: `https://raw.githubusercontent.com/goldstandardanalytics/Lab-Testing-MCP-Lab-Ordering-for-Agents/main/assets/icon-512.png`; how to test: `Add the server URL, sign in with a Gold Standard Analytics account (a sandbox login is available from team@goldstandardanalytics.com on request) and run: What tests does Gold Standard Analytics offer for a dietary supplement, and what does each cost?`; target Cursor (Grok Bot is marked "coming soon"). Publisher Terms say plugins must be free to users and may be rejected without reasons: the connector is free to install; paid services are ordered on GSA's invoice page (fit unverified).
 - Community directory: https://grok-build.directory/plugins/new (sign in with X, GitHub or Google); repo URL as above.
 - The repo carries the Agent Plugins route (root `plugin.json`, `mcp.json`, `skills/`), which Grok Build treats as a valid plugin; there is no `.cursor-plugin/` on purpose. Requires a `LICENSE` (present, MIT) and a README.
 
 ### 2.7 Gemini CLI and Antigravity [B6]
 
-- Gemini CLI gallery: nothing to submit. The crawler reads public repos with the topic `gemini-cli-extension` and a root `gemini-extension.json`; allow 24–48 hours. Check indexing: `gh api 'search/code?q=repo:goldstandardanalytics/lab-testing-mcp+filename:gemini-extension.json'`. If you ever use GitHub Releases, the manifest `version` must equal the release tag. Install: `gemini extensions install https://github.com/goldstandardanalytics/lab-testing-mcp`.
+- Gemini CLI gallery: nothing to submit. The crawler reads public repos with the topic `gemini-cli-extension` and a root `gemini-extension.json`; allow 24–48 hours. Check indexing: `gh api 'search/code?q=repo:goldstandardanalytics/Lab-Testing-MCP-Lab-Ordering-for-Agents+filename:gemini-extension.json'`. If you ever use GitHub Releases, the manifest `version` must equal the release tag. Install: `gemini extensions install https://github.com/goldstandardanalytics/Lab-Testing-MCP-Lab-Ordering-for-Agents`.
 - Antigravity Marketplace is partner-curated: interest form https://forms.gle/2EX5RFYPoJe1UgxR9 (needs `displayName`, `description`, `version`, `logo` ≥128 px square, ≤3 `suggestedPrompts`, `author`, a README; validate with `agy plugin validate --strict ./`).
 
 ### 2.8 Docker MCP Catalog [A11]
 
-Fork https://github.com/docker/mcp-registry; copy `submissions/docker/servers/gold-standard-analytics/` to `servers/gold-standard-analytics/` (three files); run `task validate -- --name gold-standard-analytics`, `task catalog -- gold-standard-analytics`, `docker mcp catalog import $PWD/catalogs/gold-standard-analytics/catalog.yaml`, `docker mcp server enable gold-standard-analytics`, `docker mcp oauth authorize gold-standard-analytics`; open the PR from the fork (squash on approval; listing within about 24 hours). Share test credentials through https://forms.gle/6Lw3nsvu2d6nFg8e6. Title: `Add Gold Standard Analytics (remote, OAuth)`. Body: `Remote Streamable HTTP server for Gold Standard Analytics (analytical lab testing: catalog, quotes, order tracking, certificate verification). OAuth 2.1 with PKCE, DCR and CIMD. Docs: https://www.goldstandardanalytics.com/developers/docs/use-with-ai. Repo (MIT): https://github.com/goldstandardanalytics/lab-testing-mcp. Test credentials sent through the form.` Whether Docker's OAuth broker accepts a custom provider is unverified; the API-key variant (header `Authorization: Bearer ${VAR}` with `config.secrets`) is the fallback.
+Fork https://github.com/docker/mcp-registry; copy `submissions/docker/servers/gold-standard-analytics/` to `servers/gold-standard-analytics/` (three files); run `task validate -- --name gold-standard-analytics`, `task catalog -- gold-standard-analytics`, `docker mcp catalog import $PWD/catalogs/gold-standard-analytics/catalog.yaml`, `docker mcp server enable gold-standard-analytics`, `docker mcp oauth authorize gold-standard-analytics`; open the PR from the fork (squash on approval; listing within about 24 hours). Share test credentials through https://forms.gle/6Lw3nsvu2d6nFg8e6. Title: `Add Gold Standard Analytics (remote, OAuth)`. Body: `Remote Streamable HTTP server for Gold Standard Analytics (analytical lab testing: catalog, quotes, order tracking, certificate verification). OAuth 2.1 with PKCE, DCR and CIMD. Docs: https://www.goldstandardanalytics.com/developers/docs/use-with-ai. Repo (MIT): https://github.com/goldstandardanalytics/Lab-Testing-MCP-Lab-Ordering-for-Agents. Test credentials sent through the form.` Whether Docker's OAuth broker accepts a custom provider is unverified; the API-key variant (header `Authorization: Bearer ${VAR}` with `config.secrets`) is the fallback.
 
 ### 2.9 punkpeye/awesome-remote-mcp-servers [A14, E2]
 
@@ -173,7 +177,7 @@ Free form https://mcpservers.org/submit (review within 2 weeks; Premium $39 is n
 
 ### 2.12 Cline, Raycast, Kilo, Kiro, Obot [A11, A12]
 
-- **Cline:** open an issue from the `mcp-server-submission.yml` template at https://github.com/cline/mcp-marketplace. Repo URL `https://github.com/goldstandardanalytics/lab-testing-mcp`; logo `assets/icon-400.png` (400x400 PNG); reason `Official remote MCP server of an analytical testing laboratory: catalog, quotes, order tracking and certificate verification; OAuth 2.1; no local install.` Tick both boxes only after testing an install from the README or `llms-install.md` alone. Cline's remote config needs `"type": "streamableHttp"` (in `llms-install.md` and `examples/cline_mcp_settings.json`).
+- **Cline:** open an issue from the `mcp-server-submission.yml` template at https://github.com/cline/mcp-marketplace. Repo URL `https://github.com/goldstandardanalytics/Lab-Testing-MCP-Lab-Ordering-for-Agents`; logo `assets/icon-400.png` (400x400 PNG); reason `Official remote MCP server of an analytical testing laboratory: catalog, quotes, order tracking and certificate verification; OAuth 2.1; no local install.` Tick both boxes only after testing an install from the README or `llms-install.md` alone. Cline's remote config needs `"type": "streamableHttp"` (in `llms-install.md` and `examples/cline_mcp_settings.json`).
 - **Raycast:** PR to https://github.com/raycast/extensions adding `submissions/raycast/entry.ts` to `OFFICIAL_ENTRIES` in `extensions/model-context-protocol-registry/src/registries/builtin/entries.ts`, plus the changelog line in `submissions/raycast/CHANGELOG-line.md` on top of that extension's `CHANGELOG.md`; run `npm test` and `ray lint`.
 - **Kilo:** PR to https://github.com/Kilo-Org/kilo-marketplace adding `submissions/kilo/mcps/gold-standard-analytics/MCP.yaml` as `mcps/gold-standard-analytics/MCP.yaml`; from `bin/`: `pnpm install`, `pnpm exec tsx generate-mcps-marketplace.ts`, `pnpm test`, `pnpm run typecheck:mcps`.
 - **Kiro:** public repo form https://kiro.dev/powers/submit/ (repo URL, name `Gold Standard Analytics`, email `team@goldstandardanalytics.com`, use case `Lab testing and certificates` (3–4 words), logo `assets/icon-512.png`). MCP-only route: https://kiro.dev/registry/submit/?type=mcp with install link `https://kiro.dev/launch/mcp/add?name=gold-standard-analytics&config=%7B%22url%22%3A%22https%3A%2F%2Fwww.goldstandardanalytics.com%2Fapi%2Fmcp%22%7D`.
@@ -210,7 +214,7 @@ All from team@goldstandardanalytics.com.
 >
 > Hello,
 >
-> Gold Standard Analytics, an analytical testing laboratory in Houston, Texas, publishes a remote MCP server in the official MCP Registry as com.goldstandardanalytics/lab-testing (version 2.0.1, Streamable HTTP, OAuth 2.1 with PKCE, dynamic client registration and client ID metadata documents). The registry entry links its public repository: https://github.com/goldstandardanalytics/lab-testing-mcp (MIT; client configurations, a Claude plugin, Agent Skills). Documentation: https://www.goldstandardanalytics.com/developers/docs/use-with-ai
+> Gold Standard Analytics, an analytical testing laboratory in Houston, Texas, publishes a remote MCP server in the official MCP Registry as com.goldstandardanalytics/lab-testing (version 2.0.2, Streamable HTTP, OAuth 2.1 with PKCE, dynamic client registration and client ID metadata documents). The registry entry links its public repository: https://github.com/goldstandardanalytics/Lab-Testing-MCP-Lab-Ordering-for-Agents (MIT; client configurations, a Claude plugin, Agent Skills). Documentation: https://www.goldstandardanalytics.com/developers/docs/use-with-ai
 >
 > Could you add it to https://github.com/mcp so it can be installed from VS Code and Copilot? We can provide a test account on request.
 >
@@ -225,7 +229,7 @@ All from team@goldstandardanalytics.com.
 >
 > Gold Standard Analytics is an analytical testing laboratory in Houston, Texas. Our official remote MCP server (https://www.goldstandardanalytics.com/api/mcp; Streamable HTTP; OAuth 2.1 with PKCE, DCR and CIMD) is published in the official MCP Registry as com.goldstandardanalytics/lab-testing. We would like to be listed in the Langdock MCP directory.
 >
-> Documentation: https://www.goldstandardanalytics.com/developers/docs/use-with-ai . Repository: https://github.com/goldstandardanalytics/lab-testing-mcp . We can provide a test account without two-factor authentication on request.
+> Documentation: https://www.goldstandardanalytics.com/developers/docs/use-with-ai . Repository: https://github.com/goldstandardanalytics/Lab-Testing-MCP-Lab-Ordering-for-Agents . We can provide a test account without two-factor authentication on request.
 >
 > Thank you,
 > Gold Standard Analytics, team@goldstandardanalytics.com
@@ -236,7 +240,7 @@ All from team@goldstandardanalytics.com.
 >
 > Hello,
 >
-> We are the publisher of the MCP server com.goldstandardanalytics/lab-testing (official MCP Registry, version 2.0.1), which your directory may already list from the registry. We would like to claim the listing and get the verified badge. Domain: goldstandardanalytics.com (the registry namespace is verified by DNS). Repository: https://github.com/goldstandardanalytics/lab-testing-mcp . Contact: team@goldstandardanalytics.com
+> We are the publisher of the MCP server com.goldstandardanalytics/lab-testing (official MCP Registry, version 2.0.2), which your directory may already list from the registry. We would like to claim the listing and get the verified badge. Domain: goldstandardanalytics.com (the registry namespace is verified by DNS). Repository: https://github.com/goldstandardanalytics/Lab-Testing-MCP-Lab-Ordering-for-Agents . Contact: team@goldstandardanalytics.com
 >
 > Thank you,
 > Gold Standard Analytics
@@ -245,7 +249,7 @@ All from team@goldstandardanalytics.com.
 
 ## 4. Draft issue body for Cline (after a real install test in Cline)
 
-Title: `[Server Submission]: Gold Standard Analytics`. GitHub Repository URL: `https://github.com/goldstandardanalytics/lab-testing-mcp`. Logo: `https://raw.githubusercontent.com/goldstandardanalytics/lab-testing-mcp/main/assets/icon-400.png` (400x400 PNG). Tick both checkboxes only after Cline has installed it from `llms-install.md` alone. Additional information: `Official remote MCP server of Gold Standard Analytics, an analytical testing laboratory in Houston: catalog, quotes, order tracking and certificate verification. Streamable HTTP with OAuth 2.1 (PKCE); an API key is the alternative. No local install.`
+Title: `[Server Submission]: Gold Standard Analytics`. GitHub Repository URL: `https://github.com/goldstandardanalytics/Lab-Testing-MCP-Lab-Ordering-for-Agents`. Logo: `https://raw.githubusercontent.com/goldstandardanalytics/Lab-Testing-MCP-Lab-Ordering-for-Agents/main/assets/icon-400.png` (400x400 PNG). Tick both checkboxes only after Cline has installed it from `llms-install.md` alone. Additional information: `Official remote MCP server of Gold Standard Analytics, an analytical testing laboratory in Houston: catalog, quotes, order tracking and certificate verification. Streamable HTTP with OAuth 2.1 (PKCE); an API key is the alternative. No local install.`
 
 ## 5. Owner actions (from the first submission pass)
 

@@ -5,7 +5,7 @@ compatibility: Requires the Gold Standard Analytics MCP server (https://www.gold
 license: MIT
 metadata:
   author: Gold Standard Analytics
-  version: "2.0.1"
+  version: "2.0.2"
 ---
 
 # Read a Gold Standard Analytics certificate

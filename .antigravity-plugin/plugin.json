@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "gold-standard-analytics",
   "displayName": "Gold Standard Analytics",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "description": "Work with Gold Standard Analytics, a testing laboratory in Houston: browse tests and prices, get quotes, place and track orders, read results and verify certificates of analysis.",
   "logo": "assets/logo.png",
   "suggestedPrompts": [
@@ -15,7 +15,7 @@
     "url": "https://www.goldstandardanalytics.com"
   },
   "homepage": "https://www.goldstandardanalytics.com",
-  "repository": "https://github.com/goldstandardanalytics/lab-testing-mcp",
+  "repository": "https://github.com/goldstandardanalytics/Lab-Testing-MCP-Lab-Ordering-for-Agents",
   "license": "MIT",
   "keywords": [
     "lab-testing",

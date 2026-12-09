@@ -1,7 +1,7 @@
 {
   "serverInfo": {
     "name": "gold-standard-analytics",
-    "version": "2.0.1"
+    "version": "2.0.2"
   },
   "authentication": {
     "required": true,

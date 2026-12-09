@@ -1,6 +1,6 @@
 {
   "name": "gold-standard-analytics",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "description": "Work with Gold Standard Analytics, a testing laboratory in Houston: browse tests and prices, get quotes, place and track orders, read results and verify certificates of analysis.",
   "mcpServers": {
     "gold-standard-analytics": {

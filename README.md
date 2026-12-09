@@ -15,12 +15,12 @@ This repository holds client configurations, a Claude plugin, a Codex plugin mar
 | Client | How |
 | --- | --- |
 | **Claude** (claude.ai, Desktop) | Settings > Connectors > Add custom connector, paste the URL above, Connect and sign in. One-click: [add the connector](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Gold%20Standard%20Analytics&connectorUrl=https%3A%2F%2Fwww.goldstandardanalytics.com%2Fapi%2Fmcp) |
-| **Claude Code** | `claude mcp add --transport http gold-standard-analytics https://www.goldstandardanalytics.com/api/mcp`, then `/mcp` and Authenticate. With skills: `claude plugin marketplace add goldstandardanalytics/lab-testing-mcp` then `claude plugin install gold-standard-analytics@gold-standard-analytics` |
+| **Claude Code** | `claude mcp add --transport http gold-standard-analytics https://www.goldstandardanalytics.com/api/mcp`, then `/mcp` and Authenticate. With skills: `claude plugin marketplace add goldstandardanalytics/Lab-Testing-MCP-Lab-Ordering-for-Agents` then `claude plugin install gold-standard-analytics@gold-standard-analytics` |
 | **ChatGPT** | On the web: Plugins > + > Add custom MCP server, enter the URL, choose OAuth, then Create as a plugin and install it. OpenAI documents this for Business and Enterprise/Edu workspaces (admins create it); other plans are not documented. A directory listing is planned |
-| **Codex** | `~/.codex/config.toml` ([example](examples/codex-config.toml)), then `codex mcp login gold-standard-analytics`; or `codex plugin marketplace add goldstandardanalytics/lab-testing-mcp` |
+| **Codex** | `~/.codex/config.toml` ([example](examples/codex-config.toml)), then `codex mcp login gold-standard-analytics`; or `codex plugin marketplace add goldstandardanalytics/Lab-Testing-MCP-Lab-Ordering-for-Agents` |
 | **VS Code** (GitHub Copilot) | [Install in VS Code](vscode:mcp/install?%7B%22name%22%3A%22gold-standard-analytics%22%2C%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fwww.goldstandardanalytics.com%2Fapi%2Fmcp%22%7D), or `.vscode/mcp.json` ([example](examples/vscode-mcp.json)) |
 | **Cursor / Grok Build** | [Add to Cursor](cursor://anysphere.cursor-deeplink/mcp/install?name=gold-standard-analytics&config=eyJ1cmwiOiJodHRwczovL3d3dy5nb2xkc3RhbmRhcmRhbmFseXRpY3MuY29tL2FwaS9tY3AifQ%3D%3D), or `~/.cursor/mcp.json` ([example](examples/cursor-mcp.json)) |
-| **Gemini CLI** | `gemini extensions install https://github.com/goldstandardanalytics/lab-testing-mcp`, then `/mcp auth gold-standard-analytics` |
+| **Gemini CLI** | `gemini extensions install https://github.com/goldstandardanalytics/Lab-Testing-MCP-Lab-Ordering-for-Agents`, then `/mcp auth gold-standard-analytics` |
 | **Windsurf / Devin Desktop** | MCP settings, [example](examples/windsurf-mcp_config.json) |
 | **Cline** | `cline_mcp_settings.json`, [example](examples/cline_mcp_settings.json); an agent can follow [llms-install.md](llms-install.md) |
 | **LM Studio** | [Add to LM Studio](lmstudio://add_mcp?name=gold-standard-analytics&config=eyJ1cmwiOiJodHRwczovL3d3dy5nb2xkc3RhbmRhcmRhbmFseXRpY3MuY29tL2FwaS9tY3AifQ%3D%3D) |
