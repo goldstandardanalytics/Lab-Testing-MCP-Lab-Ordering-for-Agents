@@ -25,6 +25,12 @@ This repository holds client configurations, a Claude plugin, a Codex plugin mar
 | **Cline** | `cline_mcp_settings.json`, [example](examples/cline_mcp_settings.json); an agent can follow [llms-install.md](llms-install.md) |
 | **LM Studio** | [Add to LM Studio](lmstudio://add_mcp?name=gold-standard-analytics&config=eyJ1cmwiOiJodHRwczovL3d3dy5nb2xkc3RhbmRhcmRhbmFseXRpY3MuY29tL2FwaS9tY3AifQ%3D%3D) |
 | **Kiro** | [Add to Kiro](https://kiro.dev/launch/mcp/add?name=gold-standard-analytics&config=%7B%22url%22%3A%22https%3A%2F%2Fwww.goldstandardanalytics.com%2Fapi%2Fmcp%22%7D) |
+| **Hermes Agent** | `hermes mcp add gold-standard-analytics --url https://www.goldstandardanalytics.com/api/mcp --auth oauth`, then `hermes mcp login gold-standard-analytics`. Skills: `hermes skills tap add goldstandardanalytics/Lab-Testing-MCP-Lab-Ordering-for-Agents` |
+| **OpenClaw** | Add the URL above as a remote MCP server ([OpenClaw MCP docs](https://docs.openclaw.ai/cli/mcp/registry.md)); the skills in `skills/` follow the same SKILL.md format |
+| **Perplexity** | Plugins > Add custom, paste this repository's URL; connectors come from `mcp.json` (OAuth sign-in) |
+| **Mistral Le Chat** | Admin: Connectors > custom MCP connector, URL above, OAuth 2.1 ([docs](https://docs.mistral.ai/le-chat/knowledge-integrations/connectors/mcp-connectors)) |
+| **Manus** | Connectors > Create > MCP server, URL above |
+| **Goose, Warp, Zed, Letta** | Add the URL above as a remote (Streamable HTTP) MCP server in each app's MCP settings; in Goose use `goose configure` |
 | **Docker MCP Toolkit** | After the catalog listing: `docker mcp server enable gold-standard-analytics` |
 | **stdio-only clients** | The published `mcp-remote` bridge: [example](examples/stdio-bridge.json) |
 | **`gsa` command line** | One file, no dependencies, Node 20 or later (below) |

@@ -1,0 +1,39 @@
+{
+  "skills": [
+    {
+      "name": "gsa-choose-a-test",
+      "description": "Help a user find which Gold Standard Analytics (GSA) laboratory test or package fits the sample they want to send, through the GSA MCP server. Checks the live catalog for whether a test is offered, who performs it (in-house or a partner laboratory), its list price and its sample requirements, and says plainly when something is paused or only available on request. Use when the user asks what GSA can test, whether a particular test or matrix is offered, what a test costs, what to send, or which tests to combine for a sample.",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "gsa-order-testing",
+      "description": "Order analytical laboratory testing from Gold Standard Analytics (GSA) through its MCP server. Finds tests and prices in the live catalog, creates a server-priced quote, prices the prepaid inbound shipping label, and places the order only after the user approves the exact total, then hands over the invoice link, label and packing steps. Use when the user wants to send a sample to Gold Standard Analytics for testing, asks what a GSA test costs, wants a quote, or wants to place, repeat or pay for a lab testing order.",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "gsa-read-a-coa",
+      "description": "Read and explain a Gold Standard Analytics (GSA) certificate of analysis (COA) from the user's own account through the GSA MCP server. Lists published certificates, returns per-analyte results as printed (analyte, result, unit, specification, disposition, method, LOD, LOQ, uncertainty), explains what each column and method code means, and gives a signed PDF link. Use when the user wants to understand what a GSA certificate says, find a result, compare a result with its specification, download the PDF or see which method and instrument produced it.",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "gsa-track-order",
+      "description": "Track a Gold Standard Analytics (GSA) lab testing order from placement to the published certificate through the GSA MCP server. Reports stage-by-stage progress with real timestamps, invoice and payment status, the shipping label, tracking and door pickups, the chain of custody of each sample, and results once published, without ever estimating a date. Use when the user asks where a GSA order or sample is, whether it was paid, shipped or received, for the label or tracking number, whether results are ready, or to raise a problem with an order.",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "gsa-verify-certificate",
+      "description": "Check whether a Gold Standard Analytics (GSA) certificate of analysis (COA) is genuine, current, superseded or withdrawn, through the GSA MCP server. Checks one accession number, a certificate link or QR code, or up to twenty numbers at once, and searches the public certificate library. Use when the user has a COA, a certificate PDF, a QR code, a shop-page link, an accession number or a supplier claim about a GSA test and wants to know whether it is authentic.",
+      "files": [
+        "SKILL.md"
+      ]
+    }
+  ]
+}
