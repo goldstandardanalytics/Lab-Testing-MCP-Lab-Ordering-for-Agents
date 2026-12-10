@@ -40,7 +40,7 @@ Show the user every line item, the total and the expiry. Member pricing appears 
 
 ### 4. Price the shipping label
 
-Every order pays its inbound shipping label (customer to lab) at the carrier's live rate; it is never free. Call `gsa.quote.shipping` with the `quoteId`. Show the UPS and FedEx options, the recommended cheaper one, and the order total (testing plus label). Keep the chosen option's `quoteToken`.
+Every order pays its inbound shipping label (customer to lab) at the carrier's live rate; it is never free. Call `gsa.quote.shipping` with the `quoteId`. Show the USPS options (Ground Advantage, Priority Mail, Priority Mail Express), the recommended one (the cheapest, or Priority Mail Express for rush orders), and the order total (testing plus label). Keep the chosen option's `quoteToken`.
 
 ### 5. Ask for approval
 

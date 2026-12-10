@@ -50,7 +50,7 @@ It talks to the same REST API as the server (`/api/v1/agent`, [OpenAPI](https://
 ## What it can do
 
 - **Catalog:** tests, packages, current list prices and sample requirements; whether a test is offered and who performs it.
-- **Quotes and orders:** server-priced, locked quotes; live UPS and FedEx prices for the prepaid inbound label; orders placed only after you approve the exact total.
+- **Quotes and orders:** server-priced, locked quotes; live USPS prices (Ground Advantage, Priority Mail, Priority Mail Express) for the prepaid inbound label; orders placed only after you approve the exact total.
 - **Tracking:** stage-by-stage progress with real timestamps, invoices, shipments, door pickups and the chain of custody of each sample.
 - **Results:** published certificates with per-analyte results, a plain-language reading of each row, signed PDF links and instrument data.
 - **Verification:** any GSA certificate by accession number, link or QR code, including withdrawn and superseded ones.
