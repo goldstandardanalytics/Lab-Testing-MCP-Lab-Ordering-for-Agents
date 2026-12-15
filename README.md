@@ -33,9 +33,15 @@ This repository holds client configurations, a Claude plugin (full server, at th
 | **Goose, Warp, Zed, Letta** | Add the URL above as a remote (Streamable HTTP) MCP server in each app's MCP settings; in Goose use `goose configure` |
 | **Docker MCP Toolkit** | After the catalog listing: `docker mcp server enable gold-standard-analytics` |
 | **stdio-only clients** | The published `mcp-remote` bridge: [example](examples/stdio-bridge.json) |
-| **`gsa` command line** | One file, no dependencies, Node 20 or later (below) |
+| **`gsa` command line** | `npm i -g @gold-standard-analytics/cli`, or one file with no dependencies, Node 20 or later (below) |
 
 ### The `gsa` command line
+
+```bash
+npm i -g @gold-standard-analytics/cli   # then: gsa login, gsa help
+```
+
+Or without npm:
 
 ```bash
 curl -fsSLO https://www.goldstandardanalytics.com/cli/gsa.mjs
@@ -45,7 +51,9 @@ export GSA_API_KEY=gsa_live_…        # from Account > Developer API, or run: n
 node gsa.mjs help
 ```
 
-It talks to the same REST API as the server (`/api/v1/agent`, [OpenAPI](https://www.goldstandardanalytics.com/api/v1/openapi.json)), never prints your key and never takes a card number.
+For React and Next.js stores, certificate badges and the verified link come from [`@gold-standard-analytics/coa`](https://www.npmjs.com/package/@gold-standard-analytics/coa).
+
+The CLI talks to the same REST API as the server (`/api/v1/agent`, [OpenAPI](https://www.goldstandardanalytics.com/api/v1/openapi.json)), never prints your key and never takes a card number.
 
 ## What it can do
 

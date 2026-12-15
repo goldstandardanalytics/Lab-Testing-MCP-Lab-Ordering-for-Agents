@@ -211,7 +211,7 @@ Vercel dashboard > Connect > Browse Connectors > Submit a Service. Name `Gold St
 
 ### 2.16 Not from this repo [report sections H, I]
 
-WordPress.org plugin and npm packages (`@goldstandardanalytics/cli`, `@goldstandardanalytics/coa`) are separate artifacts; the ChatGPT plugin directory and the WooCommerce.com Marketplace are on hold pending an owner decision: see the report's section I2 (two-plugin read-only profile, verification plugin first) and I3 (WordPress.org first, then a free integration listing under the Partnership Agreement with a trimmed build).
+WordPress.org plugin and npm packages (`@gold-standard-analytics/cli`, `@gold-standard-analytics/coa`, published 15 Dec 2026) are separate artifacts; the ChatGPT plugin directory and the WooCommerce.com Marketplace are on hold pending an owner decision: see the report's section I2 (two-plugin read-only profile, verification plugin first) and I3 (WordPress.org first, then a free integration listing under the Partnership Agreement with a trimmed build).
 
 ## 3. Emails to send (drafted; none sent)
 
