@@ -17,9 +17,10 @@
     "coa",
     "quality-control"
   ],
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://www.goldstandardanalytics.com/developers/docs/directory-connectors",
   "supportUrl": "https://www.goldstandardanalytics.com/contact",
   "privacyPolicyUrl": "https://www.goldstandardanalytics.com/privacy",
-  "termsOfServiceUrl": "https://www.goldstandardanalytics.com/terms"
+  "termsOfServiceUrl": "https://www.goldstandardanalytics.com/terms",
+  "license": "MIT"
 }
