@@ -8,7 +8,7 @@ https://www.goldstandardanalytics.com/api/mcp
 
 Streamable HTTP. Sign in with OAuth 2.1 (PKCE), which MCP clients discover from the server, or send an API key from Account > Developer API as `Authorization: Bearer gsa_live_…`. Registry name: `com.goldstandardanalytics/lab-testing`.
 
-This repository holds client configurations, a Claude plugin, a Codex plugin marketplace, a Gemini CLI extension, an Antigravity plugin, an Agent Plugins manifest (Codex, Grok Build, Kiro) and Agent Skills. The server itself is hosted by Gold Standard Analytics; nothing here runs it.
+This repository holds client configurations, a Claude plugin (full server, at the root), a Claude directory plugin (`claude-directory/`: the reduced Claude edition at `/api/mcp/claude`, which never charges a card, with three skills), a Codex plugin marketplace, a Gemini CLI extension, an Antigravity plugin, an Agent Plugins manifest (Codex, Grok Build, Kiro) and Agent Skills. The server itself is hosted by Gold Standard Analytics; nothing here runs it.
 
 ## Connect
 

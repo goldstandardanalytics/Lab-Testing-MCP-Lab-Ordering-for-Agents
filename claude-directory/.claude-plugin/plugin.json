@@ -1,0 +1,25 @@
+{
+  "name": "gold-standard-analytics",
+  "displayName": "Gold Standard Analytics",
+  "version": "2.0.3",
+  "description": "Lab testing with Gold Standard Analytics in Houston: tests and prices, quotes, orders you pay on the lab's invoice page, order tracking, your results and certificate checks.",
+  "author": {
+    "name": "Gold Standard Analytics",
+    "email": "team@goldstandardanalytics.com",
+    "url": "https://www.goldstandardanalytics.com"
+  },
+  "homepage": "https://www.goldstandardanalytics.com/developers/docs/directory-connectors",
+  "repository": "https://github.com/goldstandardanalytics/Lab-Testing-MCP-Lab-Ordering-for-Agents",
+  "keywords": [
+    "lab-testing",
+    "laboratory",
+    "certificate-of-analysis",
+    "coa",
+    "quality-control"
+  ],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://www.goldstandardanalytics.com/developers/docs/directory-connectors",
+  "supportUrl": "https://www.goldstandardanalytics.com/contact",
+  "privacyPolicyUrl": "https://www.goldstandardanalytics.com/privacy",
+  "termsOfServiceUrl": "https://www.goldstandardanalytics.com/terms"
+}
