@@ -1,7 +1,7 @@
 ---
 name: gsa-coa-verification
 description: Verify that a Gold Standard Analytics (GSA) certificate of analysis (COA) is genuine and read what it reports, through the GSA MCP server. Checks one accession number, a certificate link or up to twenty accession numbers at once, flags withdrawn certificates, and for the user's own orders returns per-analyte results and PDF links exactly as published. Use when the user has a COA, a certificate PDF, an accession number or a supplier's claim about a GSA test and wants to know whether it is authentic, withdrawn or what it says.
-compatibility: Requires the Gold Standard Analytics MCP server, the Claude connector (https://www.goldstandardanalytics.com/api/mcp/claude) or the full server (https://www.goldstandardanalytics.com/api/mcp). Verification works before sign-in; reading the user's own results needs a signed-in GSA account (OAuth).
+compatibility: Requires the Gold Standard Analytics MCP server's Claude connector (https://www.goldstandardanalytics.com/api/mcp/claude). Verification works before sign-in; reading the user's own results needs a signed-in GSA account (OAuth).
 metadata:
   author: Gold Standard Analytics
   version: "1.1.0"

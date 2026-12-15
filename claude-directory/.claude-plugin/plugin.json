@@ -1,8 +1,8 @@
 {
   "name": "gold-standard-analytics",
   "displayName": "Gold Standard Analytics",
-  "version": "2.0.3",
-  "description": "Lab testing with Gold Standard Analytics in Houston: tests and prices, quotes, orders you pay on the lab's invoice page, order tracking, your results and certificate checks.",
+  "version": "2.1.0",
+  "description": "Lab testing with Gold Standard Analytics in Houston: tests and list prices, estimates, certificate checks, and your orders, invoices, shipments and results. Read-only: you order and pay on the website.",
   "author": {
     "name": "Gold Standard Analytics",
     "email": "team@goldstandardanalytics.com",

@@ -1,7 +1,7 @@
 ---
 name: gsa-track-order
 description: Track a Gold Standard Analytics (GSA) lab testing order from placement to the published certificate through the GSA MCP server. Reports stage-by-stage progress with real timestamps, the invoice and its payment link, the shipping label and tracking, and results once published, without ever estimating a date. Use when the user asks where a GSA order or sample is, whether it was paid, shipped or received, for the label or tracking number, or whether results are ready.
-compatibility: Requires the Gold Standard Analytics MCP server, the Claude connector (https://www.goldstandardanalytics.com/api/mcp/claude) or the full server (https://www.goldstandardanalytics.com/api/mcp), with a signed-in GSA account (OAuth).
+compatibility: Requires the Gold Standard Analytics MCP server's Claude connector (https://www.goldstandardanalytics.com/api/mcp/claude), with a signed-in GSA account (OAuth).
 metadata:
   author: Gold Standard Analytics
   version: "1.1.0"
